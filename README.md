@@ -1,19 +1,15 @@
 <a className="gh-badge" href="https://datahub.io/core/imf-weo"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-IMF World Economic Outlook (WEO) database. The [IMF World Economic
-Outlook][weo] is a twice-yearly survey by IMF staff that presents IMF staff
-economists' analyses of global economic developments during the near and medium
-term. Associated with the report is the [World Economic Outlook
-Database][weo-db], a country-level dataset of major macro-economic variables
-(GDP, Unemployment, Debt etc). It is the data from that database which is
-provided here.
+China's economy overtook America's in 2014 when measured at purchasing-power parity, each producing about 16% of world output. Annual figures on 44 measures, including GDP, inflation, unemployment and government debt, for about 190 economies from 1980, from the IMF's April 2015 World Economic Outlook, with its forecasts to 2020.
+
+The [IMF World Economic Outlook][weo] is a twice-yearly survey by IMF staff of global economic developments in the near and medium term. Its [database][weo-db] is a country-level dataset of major macroeconomic variables; this package holds the April 2015 edition.
 
 [weo]: http://www.imf.org/external/ns/cs.aspx?id=29
 [weo-db]: http://www.imf.org/external/ns/cs.aspx?id=28
 
 ## Data
 
-The source database is made of annual values for each country on 45 indicators
+The source database is made of annual values for each country on 44 indicators
 since 1980. In addition the database includes the IMF projects approximately 6
 years into the future.
 

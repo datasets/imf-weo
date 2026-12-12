@@ -1,6 +1,6 @@
 {
   "name": "imf-weo",
-  "title": "IMF World Economic Outlook Database",
+  "title": "IMF World Economic Outlook, April 2015",
   "homepage": "http://www.imf.org/external/ns/cs.aspx?id=28",
   "version": "0.1.0",
   "licenses": [
@@ -86,5 +86,155 @@
       }
     }
   ],
-  "collection": "economic-data"
+  "collection": "economic-data",
+  "description": "China's economy overtook America's in 2014 when measured at purchasing-power parity, each producing about 16% of world output. Annual figures on 44 measures, including GDP, inflation, unemployment and government debt, for about 190 economies from 1980, from the IMF's April 2015 World Economic Outlook, with its forecasts to 2020.",
+  "views": [
+    {
+      "name": "ppp-share",
+      "title": "China overtook the United States as the world's largest economy in 2014, at purchasing-power parity",
+      "description": "Share of world GDP measured at purchasing-power parity, in percent. Values from 2015 are IMF forecasts made in April 2015.",
+      "resources": [
+        "values"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.Indicator == 'PPPSH' && indexof(['CHN','USA','IND','JPN','DEU'], datum.Country) >= 0"
+              },
+              {
+                "calculate": "toNumber(datum.Value)",
+                "as": "share"
+              },
+              {
+                "calculate": "{'CHN':'China','USA':'United States','IND':'India','JPN':'Japan','DEU':'Germany'}[datum.Country]",
+                "as": "Economy"
+              }
+            ],
+            "mark": {
+              "type": "line"
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 8,
+                  "grid": false
+                },
+                "scale": {
+                  "zero": false
+                }
+              },
+              "y": {
+                "field": "share",
+                "type": "quantitative",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "title": "Share of world GDP at PPP (%)"
+                }
+              },
+              "color": {
+                "field": "Economy",
+                "type": "nominal",
+                "sort": [
+                  "China",
+                  "United States",
+                  "India",
+                  "Japan",
+                  "Germany"
+                ],
+                "legend": {
+                  "title": null,
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "Economy",
+                  "type": "nominal",
+                  "title": "Economy"
+                },
+                {
+                  "field": "Year",
+                  "type": "quantitative",
+                  "format": "d",
+                  "title": "Year"
+                },
+                {
+                  "field": "share",
+                  "type": "quantitative",
+                  "format": ".1f",
+                  "title": "Share of world GDP (%)"
+                }
+              ]
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "Year": 2015,
+                  "label": "IMF forecasts"
+                }
+              ]
+            },
+            "mark": {
+              "type": "rule",
+              "color": "#8b929d",
+              "strokeDash": [
+                4,
+                4
+              ]
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "Year": 2015,
+                  "y": 24,
+                  "label": "IMF forecasts"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 11,
+              "color": "#555"
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "y",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
 }
