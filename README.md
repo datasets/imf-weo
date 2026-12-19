@@ -4,6 +4,8 @@ China's economy overtook America's in 2014 when measured at purchasing-power par
 
 The [IMF World Economic Outlook][weo] is a twice-yearly survey by IMF staff of global economic developments in the near and medium term. Its [database][weo-db] is a country-level dataset of major macroeconomic variables; this package holds the April 2015 edition.
 
+For the latest edition, with country-group aggregates (World, advanced economies, emerging market and developing economies, euro area, regions), use [core/imf-world-economic-outlook](https://datahub.io/core/imf-world-economic-outlook): its `weo-aggregates.csv` has growth, inflation, government debt, budget balance and unemployment for about 30 IMF groups from 1980, with forecasts.
+
 [weo]: http://www.imf.org/external/ns/cs.aspx?id=29
 [weo-db]: http://www.imf.org/external/ns/cs.aspx?id=28
 
