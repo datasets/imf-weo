@@ -87,11 +87,11 @@
     }
   ],
   "collection": "economic-data",
-  "description": "China's economy overtook America's in 2014 when measured at purchasing-power parity, each producing about 16% of world output. Annual figures on 44 measures, including GDP, inflation, unemployment and government debt, for about 190 economies from 1980, from the IMF's April 2015 World Economic Outlook, with its forecasts to 2020.",
+  "description": "In these April 2015 figures, China's economy overtook America's in 2014 when measured at purchasing-power parity, each producing about 16% of world output. The IMF has since revised its numbers and now puts the crossover in 2016. Annual figures on 44 measures, including GDP, inflation, unemployment and government debt, for about 190 economies from 1980, from the IMF's April 2015 World Economic Outlook, with its forecasts to 2020.",
   "views": [
     {
       "name": "ppp-share",
-      "title": "China overtook the United States as the world's largest economy in 2014, at purchasing-power parity",
+      "title": "On the IMF's 2015 figures, China overtook the United States in 2014 at purchasing-power parity",
       "description": "Share of world GDP measured at purchasing-power parity, in percent. Values from 2015 are IMF forecasts made in April 2015.",
       "resources": [
         "values"
