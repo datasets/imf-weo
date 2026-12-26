@@ -13,8 +13,8 @@
   "sources": [
     {
       "name": "IMF",
-      "path": "http://www.imf.org/external/ns/cs.aspx?id=28",
-      "title": "IMF"
+      "path": "https://www.imf.org/en/Publications/WEO/weo-database/2015/April",
+      "title": "IMF World Economic Outlook Database, April 2015"
     }
   ],
   "resources": [

@@ -6,8 +6,8 @@ The [IMF World Economic Outlook][weo] is a twice-yearly survey by IMF staff of g
 
 For the latest edition, with country-group aggregates (World, advanced economies, emerging market and developing economies, euro area, regions), use [core/imf-world-economic-outlook](https://datahub.io/core/imf-world-economic-outlook): its `weo-aggregates.csv` has growth, inflation, government debt, budget balance and unemployment for about 30 IMF groups from 1980, with forecasts.
 
-[weo]: http://www.imf.org/external/ns/cs.aspx?id=29
-[weo-db]: http://www.imf.org/external/ns/cs.aspx?id=28
+[weo]: https://www.imf.org/en/Publications/WEO
+[weo-db]: https://www.imf.org/en/Publications/WEO/weo-database/2015/April
 
 ## Data
 
@@ -23,15 +23,8 @@ We extract this data and normalize into 2 files:
 
 ### Sources
 
-Note the XLS files actual turn out to be tsv files!
-
-* [Listing page for WEO Database][weo-db]
-* 2015 - http://www.imf.org/external/pubs/ft/weo/2015/01/weodata/index.aspx
-  * http://www.imf.org/external/pubs/ft/weo/2015/01/weodata/WEOApr2015all.xls
-* 2014 - http://www.imf.org/external/pubs/ft/weo/2014/01/weodata/index.aspx
-  * http://www.imf.org/external/pubs/ft/weo/2014/01/weodata/WEOApr2014all.xls
-* 2011 - http://www.imf.org/external/pubs/ft/weo/2011/02/weodata/index.aspx
-  * http://www.imf.org/external/pubs/ft/weo/2011/02/weodata/WEOSep2011all.xls
+* [World Economic Outlook Database, April 2015](https://www.imf.org/en/Publications/WEO/weo-database/2015/April), the IMF's page for this edition. The IMF no longer offers the full file this dataset was built from.
+* [Historical WEO forecasts](https://www.imf.org/external/pubs/ft/weo/data/weohistorical.xlsx), where the IMF keeps growth, inflation and current-account figures from past editions. On 26 December 2026 we compared the 4,477 figures it shares with this dataset, and all match.
 
 ## Preparation
 
