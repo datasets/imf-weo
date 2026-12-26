@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/imf-weo"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-In these April 2015 figures, China's economy overtook America's in 2014 when measured at purchasing-power parity, each producing about 16% of world output. The IMF has since revised its numbers and now puts the crossover in 2016. Annual figures on 44 measures, including GDP, inflation, unemployment and government debt, for about 190 economies from 1980, from the IMF's April 2015 World Economic Outlook, with its forecasts to 2020.
+In these April 2015 figures, China's economy overtook America's in 2014 when measured at purchasing-power parity, each producing about 16% of world output. The IMF has since revised its numbers and [now puts the crossover in 2016](https://www.imf.org/external/datamapper/PPPSH@WEO/CHN/USA). Annual figures on 44 measures, including GDP, inflation, unemployment and government debt, for about 190 economies from 1980, from the IMF's April 2015 World Economic Outlook, with its forecasts to 2020.
 
 The [IMF World Economic Outlook][weo] is a twice-yearly survey by IMF staff of global economic developments in the near and medium term. Its [database][weo-db] is a country-level dataset of major macroeconomic variables; this package holds the April 2015 edition.
 
@@ -33,5 +33,5 @@ directory.
 
 ## License
 
-This Data Package is licensed by its maintainers under the [Public Domain Dedication and License (PDDL)](http://opendatacommons.org/licenses/pddl/1.0/).
+This Data Package is licensed by its maintainers under the [Public Domain Dedication and License (PDDL)](https://opendatacommons.org/licenses/pddl/1-0/).
 
