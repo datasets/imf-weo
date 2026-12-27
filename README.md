@@ -15,7 +15,7 @@ The source database is made of annual values for each country on 44 indicators
 since 1980. In addition the database includes the IMF projects approximately 6
 years into the future.
 
-We extract this data and normalize into 2 files:
+We extract this data and normalize into 3 files:
 
 * Indicators - `data/indicators.csv` - the list of indicators
 * Values - `data/values.csv` - set of values for each indicator, country, year tuple.
