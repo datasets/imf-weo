@@ -125,7 +125,7 @@
                 "axis": {
                   "title": null,
                   "format": "d",
-                  "tickCount": 8,
+                  "tickCount": 5,
                   "grid": false
                 },
                 "scale": {
@@ -145,17 +145,23 @@
               "color": {
                 "field": "Economy",
                 "type": "nominal",
-                "sort": [
-                  "China",
-                  "United States",
-                  "India",
-                  "Japan",
-                  "Germany"
-                ],
-                "legend": {
-                  "title": null,
-                  "orient": "top"
-                }
+                "scale": {
+                  "domain": [
+                    "China",
+                    "United States",
+                    "India",
+                    "Japan",
+                    "Germany"
+                  ],
+                  "range": [
+                    "#f58518",
+                    "#111827",
+                    "#6b7280",
+                    "#94a3b8",
+                    "#cbd5e1"
+                  ]
+                },
+                "legend": null
               },
               "tooltip": [
                 {
@@ -207,15 +213,15 @@
               "values": [
                 {
                   "Year": 2015,
-                  "y": 24,
-                  "label": "IMF forecasts"
+                  "y": 23.4,
+                  "label": "IMF forecasts \u2192"
                 }
               ]
             },
             "mark": {
               "type": "text",
-              "align": "left",
-              "dx": 6,
+              "align": "right",
+              "dx": -6,
               "fontSize": 11,
               "color": "#555"
             },
@@ -230,6 +236,141 @@
               },
               "text": {
                 "field": "label"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "Year": 1984,
+                  "share": 23.6
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "text": "United States",
+              "color": "#111827",
+              "fontSize": 12,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "share",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "Year": 1998,
+                  "share": 9.1
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "text": "China",
+              "color": "#c2410c",
+              "fontSize": 12,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "share",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "Year": 2013,
+                  "share": 8.3
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "text": "India",
+              "color": "#6b7280",
+              "fontSize": 12,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "share",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "Year": 1984,
+                  "share": 9.1
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "text": "Japan",
+              "color": "#64748b",
+              "fontSize": 12,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "share",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "Year": 1984,
+                  "share": 5.1
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "text": "Germany",
+              "color": "#64748b",
+              "fontSize": 12,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "share",
+                "type": "quantitative"
               }
             }
           }
